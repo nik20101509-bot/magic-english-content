@@ -17,7 +17,13 @@
    "t": "филиала в Великом Новгороде"
   }
  ],
- "gallery": [],
+ "gallery": [
+  {
+   "src": "https://raw.githubusercontent.com/nik20101509-bot/magic-english-content/main/photos/1798234249298-AQADGTZrG33QeUl8.jpg",
+   "dev": "pc",
+   "cap": ""
+  }
+ ],
  "courses": [
   {
    "t": "Английский для дошкольников",
